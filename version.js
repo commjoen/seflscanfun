@@ -2,9 +2,9 @@
 // This version is automatically updated by release workflows
 
 const APP_VERSION = {
-    version: "1.1.61",
+    version: "1.1.62",
     buildDate: "2026-12-14",
-    gitCommit: "af3014e",
+    gitCommit: "e7ad6c2",
     environment: "production"
 };
 
